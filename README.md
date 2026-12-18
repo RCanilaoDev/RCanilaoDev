@@ -1,6 +1,6 @@
 <pre>
 ╔══════════════════════════════════════════════════════════════════════╗
-║  RICARDO CANILAO                                     RAPTØR // 01     ║
+║  RICARDO CANILAO                                     RAPTOR // 01     ║
 ║  Digital strategist · Technical SEO · Web operations                  ║
 ╚══════════════════════════════════════════════════════════════════════╝
 </pre>
