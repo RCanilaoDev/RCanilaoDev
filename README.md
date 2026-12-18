@@ -18,6 +18,9 @@ COMMERCE   Shopify · Ecommerce
 WEB OPS    Production · Performance</pre>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td valign="top" width="50%">
 <img src="./assets/section-03.svg" alt="03 / CONTACT" width="100%">
