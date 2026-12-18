@@ -1,48 +1,32 @@
-<pre>
-╔══════════════════════════════════════════════════════════════════════╗
-║  RICARDO CANILAO                                     RAPTOR // 01     ║
-║  Digital strategist · Technical SEO · Web operations                  ║
-╚══════════════════════════════════════════════════════════════════════╝
-</pre>
+<p align="center"><img src="./assets/raptor-banner.png" alt="Blue ASCII Raptor Consulting Group logo" width="640"></p>
 
-<table>
-<tr>
-<td valign="top" width="50%">
-<pre>01 / STATUS
-──────────────────────────────────
-BASE       Huntington Beach, CA
+<img src="./assets/section-01.svg" alt="01 / STATUS" width="100%">
+
+<pre>BASE       Huntington Beach, CA
 FOCUS      Search · Commerce · Web
 SHOPIFY    8+ years · 30+ clients
 METHOD     Detection is not diagnosis</pre>
-</td>
-<td valign="top" width="50%">
-<pre>02 / CORP INFO
-──────────────────────────────────
-NAME       Raptor Consulting Group
+
+<img src="./assets/section-02.svg" alt="02 / CORP INFO" width="100%">
+
+<pre>NAME       Raptor Consulting Group
 DOMAIN     <a href="https://raptorconsultinggroup.com/">raptorconsultinggroup.com</a>
 SEARCH     Technical SEO · Architecture
 COMMERCE   Shopify · Ecommerce
 WEB OPS    Production · Performance</pre>
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-<pre>03 / CONTACT
-──────────────────────────────────
-LOCATION   Huntington Beach, CA
+
+<img src="./assets/section-03.svg" alt="03 / CONTACT" width="100%">
+
+<pre>LOCATION   Huntington Beach, CA
 GITHUB     <a href="https://github.com/RCanilaoDev">@RCanilaoDev</a>
 EMAIL      <a href="mailto:ricardo.canilao@gmail.com">ricardo.canilao@gmail.com</a>
 LINKEDIN   <a href="https://www.linkedin.com/in/ricardocan/">ricardocan</a></pre>
-</td>
-<td valign="top" width="50%">
-<pre>04 / BUILD LOG
-──────────────────────────────────
-RAPTOR     Search architecture + JSON-LD
+
+<img src="./assets/section-04.svg" alt="04 / BUILD LOG" width="100%">
+
+<pre>RAPTOR     Search architecture + JSON-LD
 EMPTAP     Terminal interface prototype
 LOST AUTO  Landing-page preview
 NEXT       Measure, verify, improve</pre>
-</td>
-</tr>
-</table>
 
 <sub>↓ Selected projects are pinned below.</sub>
