@@ -7,7 +7,8 @@
 <pre>BASE       Huntington Beach, CA
 FOCUS      Search · Commerce · Web
 SHOPIFY    8+ years · 30+ clients
-METHOD     Detection is not diagnosis</pre>
+METHOD     Detection is not diagnosis
+PROTOCOL   HQCP <a href="https://raptorconsultinggroup.com/work/systems/hqcp/">learn more</a></pre>
 </td>
 <td valign="top" width="50%">
 <img src="./assets/section-02.svg" alt="02 / CORP INFO" width="100%">
