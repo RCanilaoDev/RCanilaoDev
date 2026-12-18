@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/raptor-banner.png" alt="Blue ASCII Raptor Consulting Group logo" width="640"></p>
+<img src="./assets/raptor-banner.webp" alt="Raptor Consulting Group team reviewing search and website systems. Detection is not diagnosis." width="100%">
 
 <table>
 <tr>
