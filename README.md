@@ -1,4 +1,4 @@
-<img src="./assets/raptor-banner.jpg" alt="Raptor Consulting Group team reviewing search and website systems" width="100%">
+<img src="./assets/raptor-banner.jpeg" alt="Raptor Consulting Group eagle logo above a connected globe" width="100%">
 
 <table>
 <tr>
