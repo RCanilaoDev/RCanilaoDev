@@ -1,4 +1,4 @@
-<img src="./assets/raptor-banner.webp" alt="Raptor Consulting Group team reviewing search and website systems. Detection is not diagnosis." width="100%">
+<img src="./assets/raptor-banner.jpg" alt="Raptor Consulting Group team reviewing search and website systems" width="100%">
 
 <table>
 <tr>
